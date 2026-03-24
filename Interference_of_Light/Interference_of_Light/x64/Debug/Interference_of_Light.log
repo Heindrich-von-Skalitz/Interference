@@ -1,0 +1,18 @@
+﻿  Interference_of_Light.cpp
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(89,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(102,11): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(172,29): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(172,17): warning C4267: “初始化”: 从“size_t”转换到“const int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(201,32): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(201,20): warning C4267: “初始化”: 从“size_t”转换到“const int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(202,35): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(202,20): warning C4267: “初始化”: 从“size_t”转换到“const int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\MyMath.h(296,15): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(115,31): warning C4244: “参数”: 从“double”转换到“const unsigned __int64”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(116,32): warning C4244: “参数”: 从“double”转换到“const unsigned __int64”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(127,31): warning C4244: “参数”: 从“double”转换到“const unsigned __int64”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(128,32): warning C4244: “参数”: 从“double”转换到“const unsigned __int64”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(129,34): warning C4244: “参数”: 从“double”转换到“const unsigned __int64”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(136,43): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\ERuth\source\repos\Interference_of_Light\Interference_of_Light\Interference_of_Light.cpp(161,14): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  Interference_of_Light.vcxproj -> C:\Users\ERuth\source\repos\Interference_of_Light\x64\Debug\Interference_of_Light.exe
